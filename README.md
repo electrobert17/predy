@@ -10,4 +10,4 @@ Supplementary knowledge for Predy, the visitor assistant at CLSU's Precision and
 
 | Event | Files |
 |---|---|
-| CLAARRDEC 50th Anniversary | [event-description.md](knowledge/events/claarrdec-50th-anniversary/event-description.md) |
+| CLAARRDEC 50th Anniversary & 37th Regional Symposium (Dec 1–3, 2026) | [event-description.md](knowledge/events/claarrdec-50th-anniversary/event-description.md), [program.md](knowledge/events/claarrdec-50th-anniversary/program.md), [CLAARRDEC-50TH-ANNIV-Program.pdf](knowledge/events/claarrdec-50th-anniversary/CLAARRDEC-50TH-ANNIV-Program.pdf) |

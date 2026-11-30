@@ -5,7 +5,8 @@ organization: Central Luzon Agriculture, Aquatic, and Natural Resources Research
 partner: DOST-PCAARRD
 theme: "Fifty Years of Connecting Science, Society, and Sustainability."
 related_files:
-  - CLAARRDEC-50TH-ANNIV-Program.pdf (event program, pending upload)
+  - CLAARRDEC-50TH-ANNIV-Program.pdf (official program booklet)
+  - program.md (text transcription of the program: schedule, speakers, symposium papers, posters)
 ---
 
 # CLAARRDEC 50th Anniversary
@@ -36,6 +37,7 @@ Fifty Years of Connecting Science, Society, and Sustainability.
 - **Acronym:** CLAARRDEC
 - **Nickname:** "PCAARRD in the Region"
 - **Partner agency:** DOST-PCAARRD (Department of Science and Technology–Philippine Council for Agriculture, Aquatic and Natural Resources Research and Development)
-- **Milestone:** 50th Anniversary (golden anniversary)
+- **Milestone:** 50th Founding Anniversary (golden anniversary), held with the 37th Regional Symposium on R&D Highlights
+- **Dates / venue:** December 1–3, 2026, RIE Amphitheater, CLSU, Science City of Muñoz, Nueva Ecija (full schedule in program.md)
 - **Focus areas:** strategic R&D, technology utilization and commercialization, institutional development, policy advocacy
 - **Vision:** a sustainable and globally competitive Central Luzon
